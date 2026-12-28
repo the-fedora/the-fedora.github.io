@@ -6,6 +6,15 @@ author: the.fedora
 categories: archaeology
 tags: [archaeology, historic preservation, NHPA, politics, BAAJA, ACHP]
 ---
+*This is part of an ongoing series on the attacks on Section 106 of the National Historic Preservation Act. Other entries listed below:*
+
+*[An Attack On Section 106 and Our History]({% post_url 2026-08-01-Section 106 %})\\
+[Updates on attack on Section 106]({% post_url 2026-08-22-Sec106 Update %})\\
+[Section 106 - Bipartisan American Affordability and Jobs Act]({% post_url 2026-10-12-Sec 106 bill %})\\
+[Section 106, BAAJA, and SunZia - An Open Letter to Senators Heinrich and Whitehouse]({% post_url 2026-11-08-Sec106-BAAJA-SunZia %})\\
+[What Do We Lose (Wherefore Section 106)]({% post_url 2026-11-15-Wherefore106 %})\\
+[BAAJA Hum-Bug, or "Top Men"]({% post_url 2026-12-27-Sec106-Top Men %})*
+
 *Update 13 Nov 2026*
 
 *The bill has now been merged with H.R. 2347, a separate law already passed by the House that proposes to remove taxes on damages awarded to sexual abuse survivors. This ties the problematic "permitting reform" bill to a victim-justice cause many would support. It **does not** reduce the irreversible harm BAAJA will bring to our cultural, historical, and natural heritage. The bill ought to be withdrawn, or at least the sections that effectively nullify cultural and natural resource protections including Title III should be struck.*
